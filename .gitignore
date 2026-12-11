@@ -23,3 +23,6 @@ env/
 .idea/
 *.swp
 
+# Java compiled files
+*.class
+

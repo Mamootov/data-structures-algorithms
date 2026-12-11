@@ -12,6 +12,7 @@ Repository for Data Structures and Algorithms course assignments (Fall 2024 / پ
 | :--- | :--- | :---: |
 | **Assignment-01** | Recursive Algorithms (الگوریتم‌های بازگشتی) | Done |
 | **Assignment-02** | Determinant via Laplace Expansion (دترمینان به روش بسط لاپلاس) | Done |
+| **Assignment-03** | N-Dimensional Array - NDArray in Java (آرایه N بعدی) | Done |
 
 
 ---
@@ -28,8 +29,12 @@ DSA-Assignments/
 │       ├── README.md
 │       ├── solution.py
 │       └── main.py
-└── Assignment-02/
+├── Assignment-02/
+│   ├── README.md
+│   ├── solution.py
+│   └── main.py
+└── Assignment-03/
     ├── README.md
-    ├── solution.py
-    └── main.py
+    ├── NDArray.java
+    └── Main.java
 ```
