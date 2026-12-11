@@ -1,8 +1,8 @@
 # Data Structures & Algorithms Assignments
 
-Repository for Data Structures and Algorithms course assignments (Fall 2024 / پاییز ۱۴۰۳).
+Repository for Data Structures and Algorithms course assignments (Fall 2026 / پاییز ۱۴۰۵).
 
-**Student:** Mahan Mahmoodi  
+**Student:** Mahan Mahmoodi
 
 ---
 
@@ -10,17 +10,16 @@ Repository for Data Structures and Algorithms course assignments (Fall 2024 / پ
 
 | Assignment | Topic | Status |
 | :--- | :--- | :---: |
-| **Assignment-01** | Recursive Algorithms (الگوریتم‌های بازگشتی) | Done |
-| **Assignment-02** | Determinant via Laplace Expansion (دترمینان به روش بسط لاپلاس) | Done |
-| **Assignment-03** | N-Dimensional Array - NDArray in Java (آرایه N بعدی) | Done |
-
+| [**Assignment-01**](./Assignment-01) | Recursive Algorithms (الگوریتم‌های بازگشتی) | Done |
+| [**Assignment-02**](./Assignment-02) | Determinant via Laplace Expansion (دترمینان به روش بسط لاپلاس) | Done |
+| [**Assignment-03**](./Assignment-03) | N-Dimensional Array - NDArray in Java (آرایه N بعدی) | Done |
 
 ---
 
 ## Repository Structure
 
 ```text
-DSA-Assignments/
+data-structures-algorithms/
 ├── .gitignore
 ├── README.md
 ├── Assignment-01/
